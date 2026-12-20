@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hemanshi &amp; Genius – Wedding Invitation</title>
+<meta name="claude:search" content="An animated digital wedding invitation for Hemanshi and Genius, getting married on 23 February 2027. Tap a golden heart jewellery box to open it, then scroll through a royal arch, the invitation card, a live countdown and an add-to-calendar button. Warm cream, gold and burgundy palace look, like a wedding e-card or save the date.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&amp;family=Pinyon+Script&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf5ea;--card:#fffdf8;--ink:#5b2a35;--soft:#8a6b62;--gold:#b8893b;--rose:#8c1c3a;--ln:rgba(184,137,59,.4);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1218;--card:#38191f;--ink:#f6e6d4;--soft:#d1b5a3;--gold:#e0b565;--rose:#f1a9b8;--ln:rgba(224,181,101,.45)}}
+:root[data-theme="dark"]{--bg:#2a1218;--card:#38191f;--ink:#f6e6d4;--soft:#d1b5a3;--gold:#e0b565;--rose:#f1a9b8;--ln:rgba(224,181,101,.45)}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;line-height:1.6;text-align:center;overflow-x:hidden}
+.script{font-family:"Pinyon Script","Snell Roundhand",cursive;font-weight:400;color:var(--rose)}
+.cap{letter-spacing:.28em;text-transform:uppercase;font-size:12px;color:var(--gold);font-weight:600}
+/* intro */
+#intro{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;cursor:pointer;
+background:radial-gradient(ellipse at 50% 30%,#fff3d6 0,#f3d9a4 45%,#d9a85c 100%);transition:opacity 1.4s ease,visibility 1.4s;padding:24px}
+#intro.gone{opacity:0;visibility:hidden}
+#intro .pill{position:absolute;top:calc(env(safe-area-inset-top,0px) + 18px);font-size:13px;letter-spacing:.2em;color:#7a4a1c;text-transform:uppercase}
+#box{width:min(62vw,280px);filter:drop-shadow(0 18px 22px rgba(90,40,10,.35));animation:float 3s ease-in-out infinite}
+#lid{transform-origin:50% 62%;transition:transform 1.3s cubic-bezier(.3,.7,.2,1)}
+.open #lid{transform:translateY(-46px) rotate(-14deg)}
+#ring{opacity:0;transition:opacity 1s .6s,transform 1.4s .6s;transform:translateY(14px)}
+.open #ring{opacity:1;transform:translateY(-26px)}
+.open #box{animation:none}
+#intro p{color:#6b3a14;font-style:italic;font-size:22px}
+#intro small{color:#8a5a2a;letter-spacing:.15em;font-size:12px;text-transform:uppercase}
+.open #hint{opacity:0}
+@keyframes float{50%{transform:translateY(-10px)}}
+/* petals */
+#petals{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.p{position:absolute;top:-30px;width:12px;height:16px;border-radius:70% 0 70% 0;background:#e9a3b0;opacity:.7;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(60px,110vh,0) rotate(540deg)}}
+/* sections */
+section{padding:72px 24px;max-width:720px;margin:0 auto}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;max-width:none;
+background:linear-gradient(180deg,#f5dcc0 0,var(--bg) 85%)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero{background:linear-gradient(180deg,#4a1f28 0,var(--bg) 85%)}}
+:root[data-theme="dark"] .hero{background:linear-gradient(180deg,#4a1f28 0,var(--bg) 85%)}
+.arch{width:min(86vw,380px);padding:64px 22px 48px;border:2px solid var(--gold);border-radius:999px 999px 18px 18px;
+background:radial-gradient(circle at 50% 0,rgba(255,244,220,.75),rgba(255,244,220,.15));box-shadow:0 0 0 8px var(--bg),0 0 0 9px var(--ln)}
+:root[data-theme="dark"] .arch{background:rgba(255,255,255,.04)}
+.names{font-size:clamp(54px,17vw,86px);line-height:1.05;margin:14px 0}
+.names .amp{display:block;font-size:.5em;color:var(--gold)}
+.date{font-size:24px;letter-spacing:.06em}
+.orn{color:var(--gold);letter-spacing:.5em;margin:14px 0}
+.scroll{margin-top:30px;font-size:13px;letter-spacing:.25em;color:var(--soft);animation:float 2.4s ease-in-out infinite}
+h2{font-size:clamp(38px,11vw,54px);font-weight:400}
+.invite{background:var(--card);border:1px solid var(--ln);border-radius:6px;padding:44px 26px;margin-top:26px;box-shadow:0 14px 40px rgba(120,70,40,.14);position:relative}
+.invite::before{content:"";position:absolute;inset:8px;border:1px solid var(--ln);border-radius:3px;pointer-events:none}
+.invite p{margin:12px 0}
+.big{font-size:30px}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px}
+.cd div{border:1px solid var(--ln);border-radius:12px;padding:14px 4px;background:var(--card)}
+.cd b{display:block;font-size:34px;color:var(--rose);font-weight:600;line-height:1.1}
+.cd span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+.ev{margin-top:30px;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);padding:30px 10px}
+.ev h3{font-family:"Pinyon Script",cursive;font-weight:400;font-size:40px;color:var(--rose)}
+.btn{display:inline-block;margin-top:22px;padding:14px 34px;background:var(--rose);color:#fff;text-decoration:none;letter-spacing:.18em;text-transform:uppercase;font-size:13px;font-weight:600;border-radius:2px}
+:root[data-theme="dark"] .btn{color:#2a1218}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#2a1218}}
+.lnk{display:block;margin-top:16px;color:var(--soft);font-size:15px}
+footer{padding:20px 24px 70px;color:var(--soft);font-size:15px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s,transform 1s}
+.rv.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div id="intro" role="button" aria-label="Open invitation">
+  <div class="pill">Wedding Invitation 2027</div>
+  <svg id="box" viewBox="0 0 200 190" aria-hidden="true">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe39a"/><stop offset=".5" stop-color="#d9a441"/><stop offset="1" stop-color="#8f5f1a"/></linearGradient>
+      <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8283f"/><stop offset="1" stop-color="#5a0b1c"/></linearGradient>
+    </defs>
+    <path d="M100 178 C20 130 10 82 38 66 C62 54 88 64 100 84 C112 64 138 54 162 66 C190 82 180 130 100 178Z" fill="url(#g)" stroke="#8f5f1a" stroke-width="2"/>
+    <path d="M100 160 C40 122 34 88 52 78 C70 70 90 78 100 94 C110 78 130 70 148 78 C166 88 160 122 100 160Z" fill="url(#r)"/>
+    <g id="ring"><circle cx="100" cy="92" r="17" fill="none" stroke="#fff3c8" stroke-width="5"/><path d="M100 70 l8 -12 -8 -10 -8 10z" fill="#fff" stroke="#e8d7a0" stroke-width="1.5"/></g>
+    <g id="lid"><path d="M100 98 C18 56 18 30 44 24 C66 20 88 30 100 50 C112 30 134 20 156 24 C182 30 182 56 100 98Z" fill="url(#g)" stroke="#8f5f1a" stroke-width="2"/><circle cx="100" cy="52" r="11" fill="url(#r)" stroke="#fbe39a" stroke-width="2"/></g>
+  </svg>
+  <p id="hint">Lift gently to open</p>
+  <small>Tap the heart</small>
+</div>
+<div id="petals"></div>
+
+<section class="hero">
+  <div class="cap rv">Together with their families</div>
+  <div class="arch rv">
+    <div class="cap">We are getting married</div>
+    <div class="names script">Hemanshi<span class="amp">&amp;</span>Genius</div>
+    <div class="orn">◆</div>
+    <div class="date">23 February 2027</div>
+  </div>
+  <div class="scroll">SCROLL ↓</div>
+</section>
+
+<section>
+  <div class="cap rv">Your invitation</div>
+  <div class="invite rv">
+    <div class="cap">You are cordially invited</div>
+    <p class="script big" style="font-size:44px">Hemanshi &amp; Genius</p>
+    <p>request the pleasure of your company<br>as they begin their forever.</p>
+    <div class="orn">❖</div>
+    <p class="big">Tuesday, 23 February 2027</p>
+    <p style="color:var(--soft);font-style:italic">Venue and timings will be shared soon</p>
+    <div class="cap" style="margin-top:22px">Let the celebrations begin</div>
+  </div>
+  <div class="cd rv" id="cd"><div><b id="d">0</b><span>Days</span></div><div><b id="h">0</b><span>Hours</span></div><div><b id="m">0</b><span>Mins</span></div><div><b id="s">0</b><span>Secs</span></div></div>
+</section>
+
+<section>
+  <div class="cap rv">The celebrating journey</div>
+  <h2 class="script rv">Our celebration</h2>
+  <div class="ev rv">
+    <h3>The Wedding</h3>
+    <p class="big">23 February 2027</p>
+    <p style="color:var(--soft)">Join us as two hearts become one. Your blessings and presence will make our day complete.</p>
+  </div>
+  <a class="btn rv" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Hemanshi+%26+Genius+Wedding&amp;dates=20270223/20270224&amp;details=We+would+love+to+celebrate+with+you." target="_blank" rel="noopener">Add to calendar</a>
+</section>
+
+<section>
+  <div class="cap rv">With all our love</div>
+  <h2 class="script rv" style="font-size:clamp(48px,14vw,72px)">Hemanshi &amp; Genius</h2>
+  <p class="rv">Some melodies stay with us forever.<br>You are part of ours.</p>
+  <div class="orn">◆</div>
+  <p class="big rv">23 February 2027</p>
+</section>
+<footer>Made with love ♡</footer>
+
+<script>
+(function(){
+  var intro=document.getElementById('intro'),opened=false;
+  function openIt(){
+    if(opened)return;opened=true;intro.classList.add('open');
+    setTimeout(function(){intro.classList.add('gone');document.body.style.overflow='';window.scrollTo(0,0)},2600);
+  }
+  document.body.style.overflow='hidden';
+  intro.addEventListener('click',openIt);
+  intro.addEventListener('keydown',openIt);
+  // petals
+  var pw=document.getElementById('petals');
+  for(var i=0;i<16;i++){
+    var e=document.createElement('i');e.className='p';
+    e.style.left=Math.random()*100+'%';
+    e.style.animationDuration=(9+Math.random()*9)+'s';
+    e.style.animationDelay=(-Math.random()*14)+'s';
+    e.style.opacity=.35+Math.random()*.4;
+    pw.appendChild(e);
+  }
+  // reveal
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
+  document.querySelectorAll('.rv').forEach(function(n){io.observe(n)});
+  // countdown (23 Feb 2027, 00:00 India time)
+  var T=new Date('2027-02-23T00:00:00+05:30').getTime();
+  function tick(){
+    var t=Math.max(0,T-Date.now()),
+    v={d:Math.floor(t/864e5),h:Math.floor(t/36e5)%24,m:Math.floor(t/6e4)%60,s:Math.floor(t/1e3)%60};
+    for(var k in v)document.getElementById(k).textContent=v[k];
+  }
+  tick();setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
